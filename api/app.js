@@ -3,7 +3,7 @@
  */
 const express = require('express');
 const morgan = require('morgan');
-const setup = require('./setup').default;
+const setup = require('./setup');
 const config = require('./config');
 
 /**
