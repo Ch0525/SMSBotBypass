@@ -1,4 +1,4 @@
-module.exports = function(request, response) {
+export default function(request, response) {
     /**
      * Intégration des dépendences SQLITE3
      */
